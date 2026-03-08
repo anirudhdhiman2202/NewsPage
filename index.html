@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PeakBharat – Two Sides of the Story</title>
+    <meta
+      name="description"
+      content="PeakBharat is a news experience showing two different sides of stories from India in an immersive, scrollable feed."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="pb-header">
+      <div class="pb-logo">
+        <span class="pb-logo-mark">PB</span>
+        <span class="pb-logo-text">PeakBharat</span>
+      </div>
+    </header>
+
+    <main class="pb-main">
+      <section class="pb-intro">
+        <h1>Action &amp; Reaction across Bharat.</h1>
+        <p>
+          On the left, see the crime. On the right, see how the system reacted.
+        </p>
+      </section>
+
+      <section
+        class="pb-feed-container"
+        aria-label="Crime and government action feed"
+      >
+        <div class="pb-split" id="pb-split">
+          <div class="pb-column pb-column--action">
+            <h2 class="pb-column-title">Action (Crime)</h2>
+
+            <article class="pb-card" data-type="action">
+              <header class="pb-card-header">
+                <h2>Fraud in state welfare scheme</h2>
+                <span class="pb-card-tag">Action</span>
+              </header>
+              <p class="pb-card-meta">Rajasthan · Reported 12 Jan</p>
+              <p class="pb-card-body">
+                Beneficiaries allege ghost accounts siphoned off welfare funds,
+                leaving genuine families without support for months.
+              </p>
+            </article>
+
+            <article class="pb-card" data-type="action">
+              <header class="pb-card-header">
+                <h2>Hit-and-run near city metro station</h2>
+                <span class="pb-card-tag">Action</span>
+              </header>
+              <p class="pb-card-meta">Bengaluru · Late night incident</p>
+              <p class="pb-card-body">
+                Two pedestrians were injured when a speeding car jumped the red
+                light and fled towards the outer ring road.
+              </p>
+            </article>
+          </div>
+
+          <div class="pb-column pb-column--reaction">
+            <h2 class="pb-column-title">Reaction (Government)</h2>
+
+            <article class="pb-card" data-type="reaction">
+              <header class="pb-card-header">
+                <h2>Audit ordered into welfare payouts</h2>
+                <span class="pb-card-tag pb-card-tag--alt">Reaction</span>
+              </header>
+              <p class="pb-card-meta">Rajasthan · Within 72 hours</p>
+              <p class="pb-card-body">
+                A multi-department audit was announced, with suspended accounts
+                under review and a helpline opened for affected citizens.
+              </p>
+            </article>
+
+            <article class="pb-card" data-type="reaction">
+              <header class="pb-card-header">
+                <h2>CCTV trail and public tipline opened</h2>
+                <span class="pb-card-tag pb-card-tag--alt">Reaction</span>
+              </header>
+              <p class="pb-card-meta">Bengaluru · Ongoing investigation</p>
+              <p class="pb-card-body">
+                Traffic police released CCTV stills of the vehicle and launched
+                a dedicated tipline encouraging commuters to share any leads.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+
