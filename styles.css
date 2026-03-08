@@ -171,6 +171,27 @@ img {
   color: var(--text-soft);
 }
 
+.pb-column-titles {
+  width: 100%;
+  max-width: var(--feed-width);
+  margin: 0 auto 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pb-column-titles .pb-column-title {
+  flex: 1;
+}
+
+.pb-column-titles .pb-column-title:first-child {
+  text-align: left;
+}
+
+.pb-column-titles .pb-column-title:last-child {
+  text-align: right;
+}
+
 .pb-feed-container {
   width: 100%;
   display: flex;
