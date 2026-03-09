@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <!-- Site header: sticky bar with logo (pb = PeakBharat namespace) -->
     <header class="pb-header">
       <div class="pb-logo">
         <span class="pb-logo-mark">PB</span>
@@ -19,6 +20,7 @@
     </header>
 
     <main class="pb-main">
+      <!-- Intro block: explains the two-column concept (crime vs reaction) -->
       <section class="pb-intro">
         <h1>Action &amp; Reaction across Bharat.</h1>
         <p>
@@ -26,16 +28,19 @@
         </p>
       </section>
 
+      <!-- Column labels: "Action" and "Reaction" on one line, aligned above the feed -->
       <div class="pb-column-titles">
         <h2 class="pb-column-title">Action</h2>
         <h2 class="pb-column-title">Reaction</h2>
       </div>
 
+      <!-- Main feed: two columns of cards (action = crime, reaction = government response) -->
       <section
         class="pb-feed-container"
         aria-label="Crime and government action feed"
       >
         <div class="pb-split" id="pb-split">
+          <!-- Left column: crime/action stories -->
           <div class="pb-column pb-column--action">
             <article class="pb-card" data-type="action">
               <header class="pb-card-header">
@@ -62,6 +67,7 @@
             </article>
           </div>
 
+          <!-- Right column: government reaction stories -->
           <div class="pb-column pb-column--reaction">
             <article class="pb-card" data-type="reaction">
               <header class="pb-card-header">
@@ -91,6 +97,7 @@
       </section>
     </main>
 
+    <!-- App logic (e.g. scroll sync, interactions) -->
     <script src="app.js"></script>
   </body>
 </html>
