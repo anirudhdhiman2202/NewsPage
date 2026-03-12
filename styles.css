@@ -227,6 +227,9 @@ img {
 /* Individual news card (action or reaction); gradient and glow via ::before */
 .pb-card {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
   background: radial-gradient(circle at top left, #192349, #0a0f25 50%, #050816);
   border-radius: var(--radius-lg);
   padding: 18px 16px 14px;
@@ -308,6 +311,38 @@ img {
   font-size: 14px;
   line-height: 1.5;
   color: #e1e6ff;
+}
+
+/* Clamp body text so all cards stay a similar height; JS can expand it */
+.pb-card-body {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.pb-card-body.is-expanded {
+  display: block;
+  -webkit-line-clamp: unset;
+}
+
+/* Read more icon/button, only shown when the card text overflows */
+.pb-card-readmore {
+  align-self: flex-end;
+  margin-top: 4px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--accent-alt);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  display: none;
+}
+
+.pb-card.has-overflow .pb-card-readmore {
+  display: inline-flex;
 }
 
 /* Two-column layout: same width as column-titles; side-by-side on desktop */
